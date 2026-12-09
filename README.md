@@ -44,6 +44,11 @@ the SQL extraction scripts against their local database copies.
    `analysis/v31_encephalitis_only.py` (reclassification of the two
    encephalitis-only stays) and `analysis/v31_pooled.py`
    (DerSimonian–Laird pooling).
+8. **Rejection response and pre-specified outcome analyses** — `analysis/v13_db_analyses.py` (creatinine-only AKI, stricter SLE
+   ascertainment, immunosuppressive treatment), `analysis/v14_outcomes.py`
+   (mediator timing, recurrent episodes, delirium burden), `analysis/v14b_robustness.py`
+   (informative denominator, 48-hour landmark, proportional odds) and
+   `analysis/v14_finegray.R` (competing-risk check).
 
 ## Environment & paths
 
@@ -101,5 +106,5 @@ MIT — see [LICENSE](LICENSE).
 Wang K, et al. *Cognitive/Neuropsychiatric Involvement and Acute Kidney Injury
 in Critically Ill Patients With Systemic Lupus Erythematosus: A Derivation and
 External Consistency Study.* (submitted). Code: https://github.com/morrosun/npsle-aki-analysis
-(tag `v1.3.0`; archived at Zenodo, version DOI https://doi.org/10.5281/zenodo.23806112,
-concept DOI https://doi.org/10.5281/zenodo.22066848).
+(tag `v1.4.0`; archived at Zenodo, concept DOI https://doi.org/10.5281/zenodo.22066848;
+see the Zenodo record for the version-specific DOI).
